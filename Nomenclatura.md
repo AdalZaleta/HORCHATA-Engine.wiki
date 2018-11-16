@@ -1,8 +1,5 @@
 ### NOMBRE CLASES PRINCIPALES
 * hoClaseName
-
-***
-
 ### VARIABLES INTERNAS DE CLASE
 * nombreVariable
 ### FUNCIONES
