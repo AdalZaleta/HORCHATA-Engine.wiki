@@ -2,27 +2,15 @@
 * hoClaseName
 ### VARIABLES INTERNAS DE CLASE
 * nombreVariable
-
--FUNCIONES
-
-NombreFuncion
-
--VARIABLES INTERNAS FUNCIONES
-
-nombreVariable
-
--PARAMETROS
-
-_nombreVariable
-
--COMENTARIOS
-
-Español por bloque
-
--NOMBRE ARCHIVOS
-
-NombreArchivo
-
--IDIOMA DE CODIGO
-
-Ingles
+### FUNCIONES
+* NombreFuncion
+### VARIABLES INTERNAS FUNCIONES
+* nombreVariable
+### PARAMETROS
+* nombreVariable
+### COMENTARIOS
+* Español por bloque
+### NOMBRE ARCHIVOS
+* NombreArchivo
+### IDIOMA DE CODIGO
+*Ingles
